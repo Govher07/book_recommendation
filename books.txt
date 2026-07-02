@@ -1,0 +1,6 @@
+Douglas Adams,The Hitchhiker's Guide To The Galaxy,1979
+Richard Adams,Watership Down,1972
+Harper Lee,To Kill a Mockingbird,1960
+C.S. Lewis,The Lion the Witch and the Wardrobe,1984
+Maya Angelou,I Know Why the Caged Bird Sings,1969
+J.R.R. Tolkien,The Hobbit,1937
